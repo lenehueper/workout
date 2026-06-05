@@ -1,0 +1,15 @@
+{
+  "name": "June Training Plan",
+  "short_name": "Train.June",
+  "description": "Personal strength, running and bike training plan with weight logging.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0d100e",
+  "theme_color": "#0d100e",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
